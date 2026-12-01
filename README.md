@@ -15,11 +15,7 @@ and technology-driven business solutions.
 
 <br/>
 
-<a href="https://nexolytebd.com">
-  <img src="https://img.shields.io/badge/Nexolyte-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/imamhossain-smartsoft">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -64,26 +60,7 @@ Currently working as a Laravel Developer, with experience in frontend developmen
 
 ## 🚀 Projects & Ventures
 
-### 01. Nexolyte Solution Ltd.
-
-**Technology-driven software solutions company**
-
-Founder & CEO | [nexolytebd.com](https://nexolytebd.com)
-
-Building practical software solutions for businesses, with a focus on modern web technologies, automation and intelligent business systems.
-
-### 02. Nexolyte Smart POS
-
-**Multi-business Point of Sale & Management System**
-
-A business management solution designed for retail, pharmacy, electronics and service businesses.
-
-- Smart billing and inventory management.
-- Customer management and due tracking.
-- Product, stock and sales reporting.
-- Business-specific management features.
-
-### 03. Halkhata
+### 01. Halkhata
 
 **Grocery POS & Retail Management SaaS**
 
@@ -130,11 +107,11 @@ An offline-first retail management platform designed for Bangladeshi grocery and
 <div align="center">
 
 <!-- Dark Mode -->
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<a href="https://github.com/imamhossain-smartsoft">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=imamhossain-smartsoft&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
+<a href="https://github.com/imamhossain-smartsoft">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imamhossain-smartsoft&layout=compact&theme=github_dark&hide_border=true" />
 </a>
 
 </div>
@@ -142,18 +119,18 @@ An offline-first retail management platform designed for Bangladeshi grocery and
 <div align="center">
 
 <!-- Light Mode -->
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true&rank_icon=github#gh-light-mode-only" />
+<a href="https://github.com/imamhossain-smartsoft">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=imamhossain-smartsoft&show_icons=true&theme=default&hide_border=true&rank_icon=github#gh-light-mode-only" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=default&hide_border=true#gh-light-mode-only" />
+<a href="https://github.com/imamhossain-smartsoft">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imamhossain-smartsoft&layout=compact&theme=default&hide_border=true#gh-light-mode-only" />
 </a>
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=imamhossain-smartsoft&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
@@ -182,11 +159,11 @@ I'm always interested in connecting with developers, technology enthusiasts, fou
 
 <div align="center">
 
-<a href="https://nexolytebd.com">
-  <img src="https://img.shields.io/badge/Website-Nexolyte-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://imamhossen.netlify.app">
+  <img src="https://img.shields.io/badge/Website-Protfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/imamhossain-smartsoft">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
