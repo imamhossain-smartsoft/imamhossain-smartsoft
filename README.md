@@ -30,7 +30,6 @@ I'm a Full Stack Developer passionate about building modern, scalable, and user-
 Currently working as a Laravel Developer, with experience in frontend development and a growing focus on full-stack engineering.
 
 - 💼 Laravel Developer at **Smart Software Ltd.**
-- 🚀 Founder & CEO of **Nexolyte Solution Ltd.**
 - 🌱 Currently exploring React.js, Node.js and TypeScript.
 - 💡 Interested in SaaS, AI-powered applications and software architecture.
 - 🛠️ Building business management and retail automation solutions.
